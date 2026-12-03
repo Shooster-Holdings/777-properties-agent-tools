@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "777-properties",
+  "version": "1.0.0",
+  "description": "Search published commercial property listings and research articles from 777 Properties.",
+  "homepage": "https://777properties.com"
+}
