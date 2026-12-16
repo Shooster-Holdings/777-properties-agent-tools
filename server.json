@@ -3,8 +3,17 @@
   "name": "io.github.Shooster-Holdings/777-properties",
   "title": "777 Properties",
   "description": "Search published Broward County commercial listings, articles and leasing contact information.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://777properties.com",
   "repository": { "source": "github", "url": "https://github.com/Shooster-Holdings/777-properties-agent-tools" },
+  "icons": [
+    {
+      "src": "https://777properties.com/images/favicon.webp",
+      "mimeType": "image/webp",
+      "sizes": [
+        "300x300"
+      ]
+    }
+  ],
   "remotes": [{ "type": "streamable-http", "url": "https://777properties.com/mcp" }]
 }
