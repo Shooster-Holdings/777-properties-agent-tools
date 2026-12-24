@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Shooster-Holdings/777-properties",
+  "name": "com.777properties/mcp",
   "title": "777 Properties",
   "description": "Search published Broward County commercial listings, articles and leasing contact information.",
   "version": "1.0.1",
